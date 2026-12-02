@@ -10,7 +10,7 @@ Analyze customer data to identify churn patterns, retention trends, and key fact
 ## 📊 Dashboard Overview
 This dashboard includes:
 - Total Customers
-- Churn Rate
+- Churn  Rate
 - Churn by Contract Type
 - Churn by Internet Service
 - Customer Tenure Analysis
